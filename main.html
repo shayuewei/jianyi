@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>亲子互动成长空间 - 主界面</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      background: linear-gradient(135deg, #f8fafc 0%, #e0e7ff 100%);
+      min-height: 100vh;
+      margin: 0;
+      font-family: "微软雅黑", Arial, sans-serif;
+    }
+    .main-header {
+      text-align: center;
+      padding: 32px 0 16px 0;
+    }
+    .main-header h1 {
+      color: #6366f1;
+      margin-bottom: 8px;
+    }
+    .modules {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 32px;
+      margin-top: 32px;
+    }
+    .module-card {
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 4px 24px rgba(99,102,241,0.08);
+      width: 240px;
+      height: 160px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      transition: box-shadow 0.2s;
+      cursor: pointer;
+      text-align: center;
+    }
+    .module-card:hover {
+      box-shadow: 0 8px 32px rgba(99,102,241,0.16);
+    }
+    .module-title {
+      font-size: 1.2rem;
+      color: #6366f1;
+      margin-bottom: 8px;
+    }
+    .module-desc {
+      color: #6b7280;
+      font-size: 1rem;
+    }
+    @media (max-width: 900px) {
+      .modules {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+      }
+      .module-card {
+        width: 90vw;
+        max-width: 320px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="main-header">
+    <h1>亲子互动成长空间</h1>
+    <p>请选择你需要的功能模块</p>
+  </div>
+  <div class="modules">
+    <div class="module-card" onclick="window.location.href='task_manage.html'">
+      <div class="module-title">任务管理</div>
+      <div class="module-desc">家长设置和管理亲子任务</div>
+    </div>
+    <div class="module-card" onclick="window.location.href='task_chat.html'">
+      <div class="module-title">任务交互与记录</div>
+      <div class="module-desc">通过聊天记录任务执行与互动</div>
+    </div>
+    <div class="module-card" onclick="window.location.href='task_analysis.html'">
+      <div class="module-title">任务分析总结</div>
+      <div class="module-desc">统计与分析亲子互动和任务完成情况</div>
+    </div>
+    <div class="module-card" onclick="window.location.href='customize.html'">
+      <div class="module-title">个性化界面</div>
+      <div class="module-desc">定制家长端和儿童端的界面体验</div>
+    </div>
+  </div>
+</body>
+</html> 
